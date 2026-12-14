@@ -145,6 +145,7 @@
 - { name: rocr-runtime,                verpat: "[0-9]+\\.[0-9]+",                          incorrect: true } # therock-7.13 vs. rocm-7.2.4 tags. assuming the former unrelated
 - { name: rocs,                        verpat: "[0-9]+\\.[0-9]*[13579]\\..*",              devel: true }
 - { name: rofi-wayland,                verpat: ".*wayland.*",                              any_is_patch: true }
+- { name: rogue,                       ver: "5.4.5a",                                      setver: "5.4.5" } # tarball name; source says 5.4.5
 - { name: rpcgen,                                                    ruleset: ravenports,  ignore: true } # fake
 - { name: rpcs3,                       verlonger: 3,                                       snapshot: true }
 - { name: rpm,                         verpat: ".*9[0-9]",                                 devel: true }
